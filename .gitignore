@@ -1,2 +1,5 @@
 settings/secrets.py
 env
+logs
+config.bat
+node_modules
